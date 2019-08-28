@@ -1,4 +1,4 @@
-## schedule of presentations
+## Instructions
 
 Students, please sign up for one slot in first half and one slot in
 second half. Signup process:
@@ -6,6 +6,10 @@ second half. Signup process:
 - sign in to github.
 - Click Edit button on top right of this page.
 - Put your name and a link to the paper you want to present next to the date when you want to present.
+
+Please make sure that the link you provide gives free access to the research paper. For example "Optimizing search engines using clickthrough data" by T Joachims is not free from [ACM](https://dl.acm.org/citation.cfm?id=775067) but is free from [his web page](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf).
+
+## schedule of presentations
 
 First half.
 
@@ -21,7 +25,7 @@ First half.
 - Sep 21 pres 1:
 - Sep 21 pres 2:
 - Sep 23:
-- Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://dl.acm.org/citation.cfm?id=775067)
+- Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Sep 30 pres 2:
 - Oct 1:
 - Oct 8 pres 1:
