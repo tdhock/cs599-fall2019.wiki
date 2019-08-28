@@ -5,7 +5,10 @@ second half. Signup process:
 - create a github account if you don't have one yet.
 - sign in to github.
 - Click Edit button on top right of this page.
-- Put your name and a link to the paper you want to present next to the date when you want to present.
+- Put your name and a link to the paper you want to present next to
+  the date when you want to present.
+- Make sure you delete the paper/link from the "papers available to
+  choose" section below (so other students won't choose the same paper).
 
 Please make sure that the link you provide gives free access to the research paper. For example "Optimizing search engines using clickthrough data" by T Joachims is not free from [ACM](https://dl.acm.org/citation.cfm?id=775067) but is free from [his web page](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf).
 
@@ -56,13 +59,13 @@ Second half.
 - Nov 19 pres 2:
 - Nov 21:
 
-## suggested papers for student presentations
+## Papers available to choose
 
+* [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
 * [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 * [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
 * [Minimizing finite sums with the Stochastic Average Gradient](https://arxiv.org/abs/1309.2388)
 * [Fast Iterative Shrinkage Thresholding for Linear Inverse Problems](https://epubs.siam.org/doi/abs/10.1137/080716542)
-* [Optimizing search engines using clickthrough data](https://dl.acm.org/citation.cfm?id=775067)
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
 * [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
 * [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
@@ -81,6 +84,12 @@ Second half.
 * [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 * [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
 * [A survey of point-based POMDP solvers](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.9951&rep=rep1&type=pdf)
+* [Disciplined Convex Stochastic Programming: A New Framework for Stochastic Optimization](https://web.stanford.edu/~boyd/papers/dcsp.html)
+* [Disciplined Convex-Concave Programming ](https://web.stanford.edu/~boyd/papers/dccp.html)
+* [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
+* [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
+* [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
+* [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
 
 ## other options
 
