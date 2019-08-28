@@ -21,7 +21,7 @@ First half.
 - Sep 21 pres 1:
 - Sep 21 pres 2:
 - Sep 23:
-- Sep 30 pres 1:
+- Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://dl.acm.org/citation.cfm?id=775067)
 - Sep 30 pres 2:
 - Oct 1:
 - Oct 8 pres 1:
