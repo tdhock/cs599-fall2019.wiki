@@ -1,7 +1,11 @@
 ## schedule of presentations
 
 Students, please sign up for one slot in first half and one slot in
-second half.
+second half. Signup process:
+- create a github account if you don't have one yet.
+- sign in to github.
+- Click Edit button on top right of this page.
+- Put your name and a link to the paper you want to present next to the date when you want to present.
 
 First half.
 
