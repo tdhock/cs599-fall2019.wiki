@@ -19,6 +19,8 @@ First half.
 - Aug 29: Toby Dylan Hocking presents [A pruned dynamic programming
   algorithm to recover the best segmentations with 1 to Kmax
   change-points](https://arxiv.org/abs/1004.0887)
+- Sep 3: Toby Dylan Hocking presents [figure creation](https://github.com/tdhock/cs599-fall2019/blob/master/materials/figures.md)
+- Sep 5: Toby Dylan Hocking presents [reproducible research](https://github.com/tdhock/cs599-fall2019/blob/master/materials/reproducibility.md)
 - Sep 10 pres 1:
 - Sep 10 pres 2:
 - Sep 12:
