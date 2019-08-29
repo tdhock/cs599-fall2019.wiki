@@ -31,7 +31,7 @@ First half.
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Sep 30 pres 2:
 - Oct 1:
-- Oct 8 pres 1:
+- Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation] (https://arxiv.org/abs/1302.4245)
 - Oct 8 pres 2:
 - Oct 10:
 - Oct 15 pres 1:
