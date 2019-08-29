@@ -48,7 +48,7 @@ Second half.
 - Oct 22 pres 1:
 - Oct 22 pres 2:
 - Oct 24:
-- Oct 29 pres 1:
+- Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2:
 - Oct 31:
 - Nov 5 pres 1:
