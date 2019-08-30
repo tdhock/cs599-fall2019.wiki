@@ -35,7 +35,7 @@ First half.
 - Oct 1:
 - Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
-- Oct 10:
+- Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
 - Oct 15 pres 1:
 - Oct 15 pres 2:
 - Oct 17:
@@ -52,7 +52,7 @@ Second half.
 - Oct 29 pres 2:
 - Oct 31:
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
-- Nov 5 pres 2:
+- Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
 - Nov 12 pres 1:
 - Nov 12 pres 2:
@@ -75,7 +75,6 @@ Second half.
 * [Supervised dictionary learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 * [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 * [Gaussian process kernels for pattern discovery and extrapolation](https://arxiv.org/abs/1302.4245)
-* [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
 * [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 * [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
 * [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
