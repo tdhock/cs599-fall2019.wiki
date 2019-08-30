@@ -34,7 +34,7 @@ First half.
 - Sep 30 pres 2:
 - Oct 1:
 - Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
-- Oct 8 pres 2:
+- Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Oct 10:
 - Oct 15 pres 1:
 - Oct 15 pres 2:
@@ -51,7 +51,7 @@ Second half.
 - Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2:
 - Oct 31:
-- Nov 5 pres 1:
+- Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2:
 - Nov 7:
 - Nov 12 pres 1:
