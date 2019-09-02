@@ -55,7 +55,7 @@ Second half.
 - Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
 - Nov 12 pres 1:
-- Nov 12 pres 2:
+- Nov 12 pres 2:Nadeesh Disnaka presents[Gradient-Based Learning Applied to Document Recognition] (http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14:
 - Nov 19 pres 1:
 - Nov 19 pres 2:
@@ -74,7 +74,6 @@ Second half.
 * [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 * [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 * [Gaussian process kernels for pattern discovery and extrapolation](https://arxiv.org/abs/1302.4245)
-* [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 * [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
 * [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 * [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
