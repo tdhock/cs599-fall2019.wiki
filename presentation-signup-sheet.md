@@ -45,10 +45,8 @@ Second half.
 
 - Oct 22 pres 1:
 - Oct 22 pres 2:
-- Oct 24:
-- Oct 22 pres 1:
-- Oct 22 pres 2:
-- Oct 24:
+- Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
+- Oct 24 pres 2: 
 - Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Oct 31:
