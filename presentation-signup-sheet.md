@@ -28,7 +28,7 @@ First half.
 - Sep 17 pres 2:
 - Sep 19:
 - Sep 21 pres 1:
-- Sep 21 pres 2:
+- Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning] (http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 - Sep 23:
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Sep 30 pres 2:
