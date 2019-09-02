@@ -72,7 +72,6 @@ Second half.
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
 * [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
 * [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
-* [Supervised dictionary learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 * [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 * [Gaussian process kernels for pattern discovery and extrapolation](https://arxiv.org/abs/1302.4245)
 * [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
