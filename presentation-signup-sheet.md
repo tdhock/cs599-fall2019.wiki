@@ -27,7 +27,7 @@ First half.
 - Sep 17 pres 1:
 - Sep 17 pres 2:
 - Sep 19:
-- Sep 21 pres 1: Anuraag Srivastava presents [Optimal multiple changepoint algorithm](https://link.springer.com/article/10.1007/s11222-016-9636-3)
+- Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning] (http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 - Sep 23:pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
@@ -50,7 +50,7 @@ Second half.
 - Oct 22 pres 2:
 - Oct 24:
 - Oct 29 pres 1: Chris Coffey presents [TBD]
-- Oct 29 pres 2:
+- Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Oct 31:
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2: Md Ashiqul Amin [TBD]
