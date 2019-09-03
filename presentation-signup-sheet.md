@@ -78,7 +78,6 @@ Second half.
 * [A survey of point-based POMDP solvers](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.9951&rep=rep1&type=pdf)
 * [Disciplined Convex Stochastic Programming: A New Framework for Stochastic Optimization](https://web.stanford.edu/~boyd/papers/dcsp.html)
 * [Disciplined Convex-Concave Programming ](https://web.stanford.edu/~boyd/papers/dccp.html)
-* [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 * [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 * [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
 * [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
