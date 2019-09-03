@@ -31,7 +31,7 @@ First half.
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning] (http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 - Sep 23:pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
-- Sep 30 pres 2: Alexander Dahlmann Convolutional kernel networks(http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
+- Sep 30 pres 2: Alexander Dahlmann presents Convolutional kernel networks(http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 - Oct 1: Junting Chen presents [Support-vector networks]
 (https://link.springer.com/article/10.1007/BF00994018)
 - Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
