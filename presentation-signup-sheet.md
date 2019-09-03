@@ -43,7 +43,7 @@ First half.
 
 Second half.
 
-- Oct 22 pres 1:
+- Oct 22 pres 1: Zaoyi Chi [TBD]
 - Oct 22 pres 2:
 - Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
 - Oct 24 pres 2: 
