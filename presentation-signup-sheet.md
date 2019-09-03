@@ -57,8 +57,8 @@ Second half.
 - Nov 12 pres 2:Nadeesh Disnaka presents[Gradient-Based Learning Applied to Document Recognition] (http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [TBD]
 - Nov 19 pres 1: Ruiyang Tian [TBD]
-- Nov 19 pres 2:
-- Nov 21:
+- Nov 19 pres 2: Lihua Diao [TBD]
+- Nov 21: Junting Chen [TBD]
 
 ## Papers available to choose
 
