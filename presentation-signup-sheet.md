@@ -61,6 +61,7 @@ Second half.
 
 ## Papers available to choose
 
+* [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
 * [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
 * [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 * [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
