@@ -33,15 +33,15 @@ First half.
   change-points](https://arxiv.org/abs/1004.0887)
 - Sep 3: Toby Dylan Hocking presents [figure creation](https://github.com/tdhock/cs599-fall2019/blob/master/materials/figures.md)
 - Sep 5: Toby Dylan Hocking presents [reproducible research](https://github.com/tdhock/cs599-fall2019/blob/master/materials/reproducibility.md)
-- Sep 10 pres 1:
+- Sep 10 pres 1: 
 - Sep 10 pres 2:
-- Sep 12:
+- Sep 12: pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 17 pres 1:
 - Sep 17 pres 2:
 - Sep 19:
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-- Sep 23:pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
+- Sep 23:pres 1: 
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 - Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
