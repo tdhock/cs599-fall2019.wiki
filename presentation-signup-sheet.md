@@ -39,7 +39,7 @@ First half.
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
 - Oct 15 pres 1: 
 - Oct 15 pres 2: Qingkun Liu presents [Minimizing finite sums with the Stochastic Average Gradient](https://arxiv.org/abs/1309.2388)
-- Oct 17:
+- Oct 17:Ruiyang Tian presents [A decision-theoretic generalization of on-line learning and an application to boosting]
 
 Second half.
 
