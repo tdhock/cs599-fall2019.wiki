@@ -74,13 +74,11 @@ Second half.
 ## Papers available to choose
 
 * [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
-* [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
 * [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 * [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
 * [SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives](https://arxiv.org/abs/1407.0202)
 * [Fast Iterative Shrinkage Thresholding for Linear Inverse Problems](https://epubs.siam.org/doi/abs/10.1137/080716542)
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
-* [Gaussian process kernels for pattern discovery and extrapolation](https://arxiv.org/abs/1302.4245)
 * [Multivariate adaptive regression splines](https://projecteuclid.org/euclid.aos/1176347963)
 * [Greedy function approximation: a gradient boosting machine](https://www.jstor.org/stable/2699986?seq=1#page_scan_tab_contents)
 * [Least Angle Regression](https://web.stanford.edu/~hastie/Papers/LARS/LeastAngle_2002.pdf)
