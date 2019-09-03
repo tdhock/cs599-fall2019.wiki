@@ -39,7 +39,7 @@ First half.
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
 - Oct 15 pres 1: Lihua Diao presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 - Oct 15 pres 2: Qingkun Liu presents [Minimizing finite sums with the Stochastic Average Gradient](https://arxiv.org/abs/1309.2388)
-- Oct 17:Ruiyang Tian presents [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1) 
+- Oct 17: Ruiyang Tian presents [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1) 
 
 Second half.
 
@@ -56,7 +56,7 @@ Second half.
 - Nov 12 pres 1:
 - Nov 12 pres 2:Nadeesh Disnaka presents[Gradient-Based Learning Applied to Document Recognition] (http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [TBD]
-- Nov 19 pres 1: Ruiyang Tian [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
+- Nov 19 pres 1: Ruiyang Tian prensents [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 - Nov 19 pres 2: Lihua Diao [TBD]
 - Nov 21: Junting Chen [TBD]
 
