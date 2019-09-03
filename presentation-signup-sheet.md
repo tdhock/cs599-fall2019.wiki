@@ -49,7 +49,7 @@ Second half.
 - Oct 24 pres 2: 
 - Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
-- Oct 31:
+- Oct 31: Alexander Dahlmann presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
@@ -79,7 +79,6 @@ Second half.
 * [Greedy function approximation: a gradient boosting machine](https://www.jstor.org/stable/2699986?seq=1#page_scan_tab_contents)
 * [Least Angle Regression](https://web.stanford.edu/~hastie/Papers/LARS/LeastAngle_2002.pdf)
 * [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
-* [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 * [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
 * [A survey of point-based POMDP solvers](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.9951&rep=rep1&type=pdf)
 * [Disciplined Convex Stochastic Programming: A New Framework for Stochastic Optimization](https://web.stanford.edu/~boyd/papers/dcsp.html)
