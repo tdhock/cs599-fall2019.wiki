@@ -10,12 +10,24 @@ second half. Signup process:
 - Make sure you delete the paper/link from the "papers available to
   choose" section below (so other students won't choose the same paper).
 
-Please make sure that the link you provide gives free access to the research paper. For example "Optimizing search engines using clickthrough data" by T Joachims is not free from [ACM](https://dl.acm.org/citation.cfm?id=775067) but is free from [his web page](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf).
+Please make sure that the link you provide gives free access to the
+research paper. For example "Optimizing search engines using
+clickthrough data" by T Joachims is not free from
+[ACM](https://dl.acm.org/citation.cfm?id=775067) but is free from [his
+web
+page](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf).
+
+Your presentation will be graded using [a 100 point
+rubric](https://github.com/tdhock/cs599-fall2019/blob/master/materials/presentation-rubric.org).
 
 ## schedule of presentations
 
 First half.
 
+- Aug 27: Toby Dylan Hocking presents "applications of machine
+  learning"
+  [slides](https://github.com/tdhock/cs599-fall2019/blob/master/2019-08-27-applications/slides.pdf),
+  [files](https://github.com/tdhock/cs599-fall2019/tree/master/2019-08-27-applications)
 - Aug 29: Toby Dylan Hocking presents [A pruned dynamic programming
   algorithm to recover the best segmentations with 1 to Kmax
   change-points](https://arxiv.org/abs/1004.0887)
@@ -28,12 +40,11 @@ First half.
 - Sep 17 pres 2:
 - Sep 19:
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
-- Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning] (http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
+- Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
 - Sep 23:pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
-- Sep 30 pres 2: Alexander Dahlmann presents Convolutional kernel networks(http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
-- Oct 1: Junting Chen presents [Support-vector networks]
-(https://link.springer.com/article/10.1007/BF00994018)
+- Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
+- Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
 - Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
@@ -54,7 +65,7 @@ Second half.
 - Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
 - Nov 12 pres 1:
-- Nov 12 pres 2:Nadeesh Disnaka presents[Gradient-Based Learning Applied to Document Recognition] (http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
+- Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [TBD]
 - Nov 19 pres 1: Ruiyang Tian prensents [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 - Nov 19 pres 2: Lihua Diao prensents [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
