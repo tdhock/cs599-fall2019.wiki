@@ -19,45 +19,46 @@ First half.
 - Aug 29: Toby Dylan Hocking presents [A pruned dynamic programming
   algorithm to recover the best segmentations with 1 to Kmax
   change-points](https://arxiv.org/abs/1004.0887)
+- Sep 3: Toby Dylan Hocking presents [figure creation](https://github.com/tdhock/cs599-fall2019/blob/master/materials/figures.md)
+- Sep 5: Toby Dylan Hocking presents [reproducible research](https://github.com/tdhock/cs599-fall2019/blob/master/materials/reproducibility.md)
 - Sep 10 pres 1:
 - Sep 10 pres 2:
 - Sep 12:
 - Sep 17 pres 1:
 - Sep 17 pres 2:
 - Sep 19:
-- Sep 21 pres 1:
-- Sep 21 pres 2:
-- Sep 23:
+- Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
+- Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning] (http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
+- Sep 23:pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
-- Sep 30 pres 2:
-- Oct 1:
-- Oct 8 pres 1:
-- Oct 8 pres 2:
-- Oct 10:
-- Oct 15 pres 1:
-- Oct 15 pres 2:
-- Oct 17:
+- Sep 30 pres 2: Alexander Dahlmann presents Convolutional kernel networks(http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
+- Oct 1: Junting Chen presents [Support-vector networks]
+(https://link.springer.com/article/10.1007/BF00994018)
+- Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
+- Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
+- Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
+- Oct 15 pres 1: Lihua Diao presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
+- Oct 15 pres 2: Qingkun Liu presents [Minimizing finite sums with the Stochastic Average Gradient](https://arxiv.org/abs/1309.2388)
+- Oct 17: Ruiyang Tian presents [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1) 
 
 Second half.
 
-- Oct 22 pres 1:
+- Oct 22 pres 1: Zaoyi Chi [TBD]
 - Oct 22 pres 2:
-- Oct 24:
-- Oct 22 pres 1:
-- Oct 22 pres 2:
-- Oct 24:
-- Oct 29 pres 1:
-- Oct 29 pres 2:
-- Oct 31:
-- Nov 5 pres 1:
-- Nov 5 pres 2:
+- Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
+- Oct 24 pres 2: 
+- Oct 29 pres 1: Chris Coffey presents [TBD]
+- Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
+- Oct 31: Alexander Dahlmann presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
+- Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
+- Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
 - Nov 12 pres 1:
-- Nov 12 pres 2:
-- Nov 14:
-- Nov 19 pres 1:
-- Nov 19 pres 2:
-- Nov 21:
+- Nov 12 pres 2:Nadeesh Disnaka presents[Gradient-Based Learning Applied to Document Recognition] (http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
+- Nov 14: Qingkun Liu [TBD]
+- Nov 19 pres 1: Ruiyang Tian prensents [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
+- Nov 19 pres 2: Lihua Diao prensents [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
+- Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
 
 ## Papers available to choose
 
@@ -65,30 +66,17 @@ Second half.
 * [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
 * [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 * [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
-* [Minimizing finite sums with the Stochastic Average Gradient](https://arxiv.org/abs/1309.2388)
 * [SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives](https://arxiv.org/abs/1407.0202)
 * [Fast Iterative Shrinkage Thresholding for Linear Inverse Problems](https://epubs.siam.org/doi/abs/10.1137/080716542)
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
-* [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
-* [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
-* [Supervised dictionary learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-* [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 * [Gaussian process kernels for pattern discovery and extrapolation](https://arxiv.org/abs/1302.4245)
-* [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
-* [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
-* [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
-* [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
-* [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
 * [Multivariate adaptive regression splines](https://projecteuclid.org/euclid.aos/1176347963)
 * [Greedy function approximation: a gradient boosting machine](https://www.jstor.org/stable/2699986?seq=1#page_scan_tab_contents)
 * [Least Angle Regression](https://web.stanford.edu/~hastie/Papers/LARS/LeastAngle_2002.pdf)
-* [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
-* [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 * [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
 * [A survey of point-based POMDP solvers](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.9951&rep=rep1&type=pdf)
 * [Disciplined Convex Stochastic Programming: A New Framework for Stochastic Optimization](https://web.stanford.edu/~boyd/papers/dcsp.html)
 * [Disciplined Convex-Concave Programming ](https://web.stanford.edu/~boyd/papers/dccp.html)
-* [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 * [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 * [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
 * [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
