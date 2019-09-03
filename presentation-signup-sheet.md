@@ -33,7 +33,7 @@ First half.
   change-points](https://arxiv.org/abs/1004.0887)
 - Sep 3: Toby Dylan Hocking presents [figure creation](https://github.com/tdhock/cs599-fall2019/blob/master/materials/figures.md)
 - Sep 5: Toby Dylan Hocking presents [reproducible research](https://github.com/tdhock/cs599-fall2019/blob/master/materials/reproducibility.md)
-- Sep 10 pres 1: 
+- Sep 10 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Sep 10 pres 2:
 - Sep 12: pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 17 pres 1:
@@ -45,7 +45,7 @@ First half.
 - Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 - Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
-- Oct 8 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
+- Oct 8 pres 1: 
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
 - Oct 15 pres 1: Lihua Diao presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
@@ -56,8 +56,7 @@ Second half.
 
 - Oct 22 pres 1: Zaoyi Chi [TBD]
 - Oct 22 pres 2:
-- Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931)
-- Oct 24 pres 2: 
+- Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931) 
 - Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Oct 31: Alexander Dahlmann presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
