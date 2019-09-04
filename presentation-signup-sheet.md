@@ -33,10 +33,10 @@ First half.
   change-points](https://arxiv.org/abs/1004.0887)
 - Sep 3: Toby Dylan Hocking presents [figure creation](https://github.com/tdhock/cs599-fall2019/blob/master/materials/figures.md)
 - Sep 5: Toby Dylan Hocking presents [reproducible research](https://github.com/tdhock/cs599-fall2019/blob/master/materials/reproducibility.md)
-- Sep 10 pres 1: Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
+- Sep 10 pres 1: 
 - Sep 10 pres 2:
 - Sep 12: pres 1: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
-- Sep 17 pres 1:
+- Sep 17 pres 1:Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Sep 17 pres 2:
 - Sep 19:
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
