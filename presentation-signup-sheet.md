@@ -65,7 +65,7 @@ Second half.
 - Nov 7:
 - Nov 12 pres 1:
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
-- Nov 14: Qingkun Liu [TBD]
+- Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
 - Nov 19 pres 1: Ruiyang Tian prensents [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 - Nov 19 pres 2: Lihua Diao prensents [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
 - Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
