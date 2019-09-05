@@ -49,9 +49,9 @@ First half.
 - Oct 8 pres 1: 
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
-- Oct 15 pres 1: Lihua Diao presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
+- Oct 15 pres 1: 
 - Oct 15 pres 2: Qingkun Liu presents [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
-- Oct 17: Ruiyang Tian presents [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1) 
+- Oct 17: 
 
 Second half.
 
@@ -67,8 +67,8 @@ Second half.
 - Nov 12 pres 1:
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
-- Nov 19 pres 1: Ruiyang Tian prensents [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
-- Nov 19 pres 2: Lihua Diao prensents [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
+- Nov 19 pres 1: 
+- Nov 19 pres 2:  
 - Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
 
 ## Papers available to choose
@@ -87,6 +87,10 @@ Second half.
 * [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 * [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
 * [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
+* [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
+* [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
+* [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
+* [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
 
 ## other options
 
