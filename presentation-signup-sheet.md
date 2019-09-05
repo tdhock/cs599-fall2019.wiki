@@ -41,9 +41,8 @@ First half.
 - Sep 19:
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-- Sep 23:pres 1: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting] 
-(http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
-- Sep 30 pres 1: Christopher Coffey presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
+- Sep 23:pres 1: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
+- Sep 30 pres 1: 
 - Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 - Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
 - Oct 8 pres 1: 
@@ -73,8 +72,7 @@ Second half.
 
 ## Papers available to choose
 
-* [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
-* [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
+* [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 * [SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives](https://arxiv.org/abs/1407.0202)
 * [Fast Iterative Shrinkage Thresholding for Linear Inverse Problems](https://epubs.siam.org/doi/abs/10.1137/080716542)
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
