@@ -60,7 +60,7 @@ Second half.
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
-- Nov 5 pres 2: Md Ashiqul Amin [TBD]
+- Nov 5 pres 2: Md Ashiqul Amin [A Deep Reinforcement Learning Approach for Internet Congestion Control](https://arxiv.org/pdf/1810.03259.pdf)
 - Nov 7:
 - Nov 12 pres 1:
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
