@@ -60,7 +60,7 @@ Second half.
 - Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931) 
 - Oct 29 pres 1: Chris Coffey presents [TBD]
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
-- Oct 31: Alexander Dahlmann presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
+- Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2: Md Ashiqul Amin [TBD]
 - Nov 7:
@@ -87,7 +87,6 @@ Second half.
 * [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 * [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
 * [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
-* [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 * [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
 * [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 * [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
