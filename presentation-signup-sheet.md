@@ -41,7 +41,7 @@ First half.
 - Sep 19:
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-- Sep 23:pres 1: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
+- Sep 23: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
 - Sep 30 pres 1: 
 - Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
 - Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
@@ -56,8 +56,8 @@ Second half.
 
 - Oct 22 pres 1: Zaoyi Chi [Graph Convolutional Networks for Text Classification](https://arxiv.org/abs/1809.05679)
 - Oct 22 pres 2: Shafkat Islam [Sparse DNNs with Improved Adversarial Robustness](https://papers.nips.cc/paper/7308-sparse-dnns-with-improved-adversarial-robustness.pdf)
-- Oct 24 pres 1: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931) 
-- Oct 29 pres 1: Chris Coffey presents [TBD]
+- Oct 24: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931) 
+- Oct 29 pres 1: 
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
 - Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
