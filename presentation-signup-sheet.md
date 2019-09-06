@@ -66,8 +66,7 @@ Second half.
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
 - Nov 19 pres 1: 
-- Nov 19 pres 2: Austin Corum presents [Atypical Facial Landmark Localisation with Stacked Hourglass Networks: A Study on 3D Facial Modelling for Medical Diagnosis]
-(https://arxiv.org/pdf/1909.02157.pdf)
+- Nov 19 pres 2: Austin Corum presents [Atypical Facial Landmark Localisation with Stacked Hourglass Networks: A Study on 3D Facial Modelling for Medical Diagnosis](https://arxiv.org/pdf/1909.02157.pdf)
 - Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
 
 ## Papers available to choose
