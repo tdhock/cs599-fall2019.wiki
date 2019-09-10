@@ -37,37 +37,38 @@ First half.
 - Sep 12: Zaoyi Chi presents [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 - Sep 17 pres 1:Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Sep 17 pres 2:
-- Sep 19:
+- Sep 19: project 1 week 1 workshop.
 - Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
 - Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-- Sep 23: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf)
+- Sep 23: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf), project 1 week 2 workshop.
 - Sep 30 pres 1: 
 - Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
-- Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018)
+- Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018), project 1 week 3 workshop.
 - Oct 8 pres 1: 
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
-- Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica)
+- Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica), project 1 week 4 workshop
 - Oct 15 pres 1: Austin Corum presents [Optimizing search engines using clickthrough data](https://www.cs.cornell.edu/people/tj/publications/joachims_02c.pdf)
 - Oct 15 pres 2: Qingkun Liu presents [Complexity analysis of the Lasso regularization path](https://arxiv.org/abs/1205.0079)
-- Oct 17: 
+- Oct 17: project 1 week 5 workshop
 
 Second half.
 
 - Oct 22 pres 1: Zaoyi Chi [Graph Convolutional Networks for Text Classification](https://arxiv.org/abs/1809.05679)
 - Oct 22 pres 2: Shafkat Islam [Sparse DNNs with Improved Adversarial Robustness](https://papers.nips.cc/paper/7308-sparse-dnns-with-improved-adversarial-robustness.pdf)
-- Oct 24: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931) 
+- Oct 24: Hannah Caldwell-Meurer [On the consistency of supervised learning with missing values](https://arxiv.org/abs/1902.06931), project 1 week 6 workshop. 
 - Oct 29 pres 1: 
 - Oct 29 pres 2: Anuraag Srivastava presents [Maximum Margin Interval Trees](http://papers.nips.cc/paper/7080-maximum-margin-interval-trees)
-- Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785)
+- Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785), project 2 week 1 workshop.
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2: Md Ashiqul Amin [A Deep Reinforcement Learning Approach for Internet Congestion Control](https://arxiv.org/pdf/1810.03259.pdf)
-- Nov 7:
+- Nov 7: project 2 week 2 workshop.
 - Nov 12 pres 1:
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
-- Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation)
+- Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation), project 2 week 3 workshop.
 - Nov 19 pres 1: 
 - Nov 19 pres 2: Austin Corum presents [Atypical Facial Landmark Localisation with Stacked Hourglass Networks: A Study on 3D Facial Modelling for Medical Diagnosis](https://arxiv.org/pdf/1909.02157.pdf)
-- Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747)
+- Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747), project 2 week 4 workshop.
+- Dec 3-12: project 2 weeks 5-6.
 
 ## Papers available to choose
 
