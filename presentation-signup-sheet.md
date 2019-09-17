@@ -38,12 +38,12 @@ First half.
 - Sep 17 pres 1:Hannah Caldwell-Meurer presents [Gaussian Process Kernels for Pattern Discovery and Extrapolation](https://arxiv.org/abs/1302.4245)
 - Sep 17 pres 2:
 - Sep 19: project 1 week 1 workshop.
-- Sep 21 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
-- Sep 21 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
-- Sep 23: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf), project 1 week 2 workshop.
-- Sep 30 pres 1: 
-- Sep 30 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
-- Oct 1: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018), project 1 week 3 workshop.
+- Sep 24 pres 1: Anuraag Srivastava presents [On optimal multiple changepoint algorithms for large data](https://link.springer.com/article/10.1007/s11222-016-9636-3)
+- Sep 24 pres 2: Nadeesh Disnaka presents [Supervised Dictionary Learning](http://papers.nips.cc/paper/3448-supervised-dictionary-learning)
+- Sep 26: Shafkat Islam presents [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](http://jmlr.org/papers/volume15/srivastava14a.old/srivastava14a.pdf), project 1 week 2 workshop.
+- Oct 1 pres 1: 
+- Oct 1 pres 2: Alexander Dahlmann presents [Convolutional kernel networks](http://papers.nips.cc/paper/5348-convolutional-kernel-networks)
+- Oct 3: Junting Chen presents [Support-vector networks](https://link.springer.com/article/10.1007/BF00994018), project 1 week 3 workshop.
 - Oct 8 pres 1: 
 - Oct 8 pres 2: Jinming Yang presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Oct 10: Md Ashiqul Amin [Character-level convolutional networks for text classification](http://papers.nips.cc/paper/5782-character-level-convolutional-networks-for-text-classifica), project 1 week 4 workshop
