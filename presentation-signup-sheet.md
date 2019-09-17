@@ -66,7 +66,7 @@ Second half.
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation), project 2 week 3 workshop.
 - Nov 19 pres 1: 
-- Nov 19 pres 2: Austin Corum presents [Atypical Facial Landmark Localisation with Stacked Hourglass Networks: A Study on 3D Facial Modelling for Medical Diagnosis](https://arxiv.org/pdf/1909.02157.pdf)
+- Nov 19 pres 2: Austin Corum presents [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 - Nov 21: Junting Chen presents [Block-coordinate Franck-Wolfe Optimization for Structural SVMs](https://arxiv.org/abs/1207.4747), project 2 week 4 workshop.
 - Dec 3-12: project 2 weeks 5-6.
 
@@ -81,7 +81,6 @@ Second half.
 * [A survey of point-based POMDP solvers](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.711.9951&rep=rep1&type=pdf)
 * [Disciplined Convex Stochastic Programming: A New Framework for Stochastic Optimization](https://web.stanford.edu/~boyd/papers/dcsp.html)
 * [Disciplined Convex-Concave Programming ](https://web.stanford.edu/~boyd/papers/dccp.html)
-* [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
 * [Disciplined Geometric Programming](https://web.stanford.edu/~boyd/papers/dgp.html)
 * [Disciplined Quasiconvex Programming](https://web.stanford.edu/~boyd/papers/dqcp.html)
 * [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
