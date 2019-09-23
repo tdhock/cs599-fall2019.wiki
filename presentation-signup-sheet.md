@@ -86,6 +86,10 @@ Second half.
 * [A decision-theoretic generalization of on-line learning and an application to boosting](https://www.sciencedirect.com/science/article/pii/S002200009791504X/pdf?md5=e471323f84c2764746c94ba206a9bc47&pid=1-s2.0-S002200009791504X-main.pdf&_valck=1)
 * [Latent dirichlet allocation](http://www.jmlr.org/papers/v3/blei03a.html)
 * [Regularization paths for generalized linear models via coordinate descent](https://www.jstatsoft.org/article/view/v033i01)
+* [Sequential Minimal Optimization: A Fast Algorithm for Training Support Vector Machines](https://www.microsoft.com/en-us/research/publication/sequential-minimal-optimization-a-fast-algorithm-for-training-support-vector-machines/)
+* [LIBLINEAR: A library for large linear classification](https://dl.acm.org/citation.cfm?id=1442794)
+* [Working set selection using second order information for training support vector machines](http://www.jmlr.org/papers/v6/fan05a.html)
+* [LIBSVM: A library for support vector machines](https://dl.acm.org/citation.cfm?id=1961199)
 
 ## other options
 
