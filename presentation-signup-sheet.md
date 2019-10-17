@@ -72,6 +72,7 @@ Second half.
 
 ## Papers available to choose
 
+* [Proximally guided stochastic subgradient method for nonsmooth, nonconvex problems](https://arxiv.org/pdf/1707.03505)
 * [SAGA: A Fast Incremental Gradient Method With Support for Non-Strongly Convex Composite Objectives](https://arxiv.org/abs/1407.0202)
 * [Fast Iterative Shrinkage Thresholding for Linear Inverse Problems](https://epubs.siam.org/doi/abs/10.1137/080716542)
 * [Group lasso with overlap and graph lasso](http://www.machinelearning.org/archive/icml2009/papers/471.pdf)
