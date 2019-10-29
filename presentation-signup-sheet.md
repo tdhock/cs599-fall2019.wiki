@@ -91,6 +91,7 @@ Second half.
 * [LIBLINEAR: A library for large linear classification](https://dl.acm.org/citation.cfm?id=1442794)
 * [Working set selection using second order information for training support vector machines](http://www.jmlr.org/papers/v6/fan05a.html)
 * [LIBSVM: A library for support vector machines](https://dl.acm.org/citation.cfm?id=1961199)
+* [The Entire Regularization Path for the Support Vector Machine](http://www.jmlr.org/papers/volume5/hastie04a/hastie04a.pdf)
 
 ## other options
 
