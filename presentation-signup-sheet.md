@@ -61,7 +61,7 @@ Second half.
 - Oct 31: Alexander Dahlmann presents [XGBoost: A Scalable tree boosting system](https://dl.acm.org/citation.cfm?id=2939785), project 2 week 1 workshop.
 - Nov 5 pres 1: Jinming Yang presents [Disciplined Multi-Convex Programming ](https://web.stanford.edu/~boyd/papers/dmcp.html)
 - Nov 5 pres 2: Md Ashiqul Amin [A Deep Reinforcement Learning Approach for Internet Congestion Control](https://arxiv.org/pdf/1810.03259.pdf)
-- Nov 7: project 2 week 2 workshop.
+- Nov 7: project 2 week 2 workshop with your partner (Prof Hocking will be absent).
 - Nov 12 pres 1:
 - Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 - Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation), project 2 week 3 workshop.
