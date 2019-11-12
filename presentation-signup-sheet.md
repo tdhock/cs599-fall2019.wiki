@@ -63,7 +63,7 @@ Second half.
 - Nov 5 pres 2: Md Ashiqul Amin [A Deep Reinforcement Learning Approach for Internet Congestion Control](https://arxiv.org/pdf/1810.03259.pdf)
 - Nov 7: project 2 week 2 workshop with your partner (Prof Hocking will be absent).
 - Nov 12 pres 1:
-- Nov 12 pres 2: Nadeesh Disnaka presents [Gradient-Based Learning Applied to Document Recognition](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
+- Nov 12 pres 2: 
 - Nov 14: Qingkun Liu [Direct Importance Estimation with Model Selection and Its Application to Covariate Shift Adaptation](http://papers.nips.cc/paper/3248-direct-importance-estimation-with-model-selection-and-its-application-to-covariate-shift-adaptation), project 2 week 3 workshop.
 - Nov 19 pres 1: 
 - Nov 19 pres 2: Austin Corum presents [CVXR: An R Package for Disciplined Convex Optimization](https://web.stanford.edu/~boyd/papers/cvxr_paper.html)
