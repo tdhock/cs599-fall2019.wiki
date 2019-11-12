@@ -92,6 +92,9 @@ Second half.
 * [Working set selection using second order information for training support vector machines](http://www.jmlr.org/papers/v6/fan05a.html)
 * [LIBSVM: A library for support vector machines](https://dl.acm.org/citation.cfm?id=1961199)
 * [The Entire Regularization Path for the Support Vector Machine](http://www.jmlr.org/papers/volume5/hastie04a/hastie04a.pdf)
+* [Learning Sparse Penalties for Change-point Detection using Max Margin Interval Regression](http://proceedings.mlr.press/v28/hocking13.html)
+* [Clusterpath: an Algorithm for Clustering using Convex Fusion Penalties](http://www.icml-2011.org/papers/419_icmlpaper.pdf)
+* [PeakSeg: constrained optimal segmentation and supervised penalty learning for peak detection in count data](http://proceedings.mlr.press/v37/hocking15.html)
 
 ## other options
 
